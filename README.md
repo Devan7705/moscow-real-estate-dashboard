@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="logo.png" alt="Moscow Real Estate Logo" width="180"/>
+<img src="Screenshots/logo.png" alt="Moscow Real Estate Logo" width="180"/>
 
 # Moscow Real Estate Dashboard
 
@@ -34,7 +34,7 @@ The project focuses on creating a clean, interactive, and visually understandabl
 
 <div align="center">
 
-<img src="Dashboard.png" alt="Moscow Real Estate Dashboard" width="1000"/>
+<img src="Screenshots/Dashboard.png" alt="Moscow Real Estate Dashboard" width="1000"/>
 
 </div>
 
