@@ -130,7 +130,7 @@ Through this project, I learned:
 
 **Devan Patel**
 
-IT Student | Aspiring Data Analyst | Power BI Learner
+IT Student
 
 ---
 
